@@ -1,0 +1,1 @@
+import{t as e}from"./shared-COWrOfYy.js";import{n as t,r as n}from"./lib-font-CLI8OQTT.js";var r=class extends n{constructor(n,r){let{p:i}=super(n,r);this.majorVersion=i.uint16,this.minorVersion=i.uint16,this.numSizes=i.uint32,t(this,`bitmapScales`,()=>[...Array(this.numSizes)].map(t=>new e(i)))}};export{r as EBSC};
